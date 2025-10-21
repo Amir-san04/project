@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Главная - Flask + MongoDB{% endblock %}
+
+{% block content %}
+<h1>🚀 Добро пожаловать в Flask + MongoDB приложение!</h1>
+
+<div style="background: #f7fafc; padding: 30px; border-radius: 10px; margin-top: 30px;">
+    <h2 style="color: #2d3748; margin-bottom: 15px;">📦 О проекте</h2>
+    <p style="font-size: 18px; line-height: 1.8;">
+        Это учебное приложение демонстрирует работу <strong>Flask</strong> с базой данных <strong>MongoDB</strong> 
+        в контейнеризированной среде <strong>Docker</strong>.
+    </p>
+    
+    <h3 style="color: #2d3748; margin-top: 25px; margin-bottom: 10px;">✨ Возможности:</h3>
+    <ul style="font-size: 16px; margin-left: 20px; line-height: 2;">
+        <li>✅ Просмотр списка пользователей</li>
+        <li>✅ Создание новых пользователей</li>
+        <li>✅ Обновление данных</li>
+        <li>✅ Удаление пользователей</li>
+        <li>✅ REST API эндпоинты</li>
+    </ul>
+    
+    <div style="margin-top: 30px;">
+        <a href="/users" style="background: #667eea; color: white; padding: 15px 30px; text-decoration: none; border-radius: 8px; display: inline-block; font-weight: 600;">
+            Перейти к списку пользователей →
+        </a>
+    </div>
+</div>
+
+<div style="background: #edf2f7; padding: 20px; border-radius: 10px; margin-top: 30px;">
+    <h3 style="color: #2d3748; margin-bottom: 10px;">🔗 API Эндпоинты:</h3>
+    <ul style="font-family: monospace; font-size: 14px; line-height: 2;">
+        <li><strong>GET</strong> /api/users - Получить всех пользователей</li>
+        <li><strong>POST</strong> /api/create - Создать пользователя</li>
+        <li><strong>PUT</strong> /api/update - Обновить пользователя</li>
+        <li><strong>DELETE</strong> /api/delete - Удалить пользователя</li>
+    </ul>
+</div>
+{% endblock %}

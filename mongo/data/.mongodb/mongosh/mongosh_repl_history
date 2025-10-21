@@ -1,0 +1,5 @@
+db.users.countDocuments()
+db.users.find()
+show collections
+use mydatabase
+show dbs

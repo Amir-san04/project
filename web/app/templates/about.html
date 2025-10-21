@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}О проекте - Flask + MongoDB{% endblock %}
+
+{% block content %}
+<h1>ℹ️ О проекте</h1>
+
+<div style="background: #f7fafc; padding: 30px; border-radius: 10px; margin-top: 30px;">
+    <h2 style="color: #2d3748; margin-bottom: 15px;">🎯 Цель проекта</h2>
+    <p style="font-size: 18px; line-height: 1.8;">
+        Данный проект создан в учебных целях для демонстрации интеграции 
+        веб-приложения на Flask с NoSQL базой данных MongoDB в контейнерной среде Docker.
+    </p>
+</div>
+
+<div style="background: #edf2f7; padding: 30px; border-radius: 10px; margin-top: 20px;">
+    <h2 style="color: #2d3748; margin-bottom: 15px;">🛠️ Технологии</h2>
+    <ul style="font-size: 16px; line-height: 2; margin-left: 20px;">
+        <li><strong>Python 3.11</strong> - язык программирования</li>
+        <li><strong>Flask 3.0</strong> - веб-фреймворк</li>
+        <li><strong>MongoDB</strong> - NoSQL база данных</li>
+        <li><strong>PyMongo</strong> - драйвер для работы с MongoDB</li>
+        <li><strong>Docker & Docker Compose</strong> - контейнеризация</li>
+    </ul>
+</div>
+
+<div style="background: #e6fffa; padding: 30px; border-radius: 10px; margin-top: 20px;">
+    <h2 style="color: #2d3748; margin-bottom: 15px;">📋 Архитектура</h2>
+    <p style="font-size: 16px; line-height: 1.8;">
+        Приложение состоит из двух сервисов, работающих в отдельных Docker-контейнерах:
+    </p>
+    <ul style="font-size: 16px; line-height: 2; margin-left: 20px; margin-top: 10px;">
+        <li><strong>web</strong> - Flask приложение (порт 8000)</li>
+        <li><strong>mongo</strong> - MongoDB сервер (порт 27017)</li>
+    </ul>
+    <p style="font-size: 16px; line-height: 1.8; margin-top: 15px;">
+        Сервисы взаимодействуют через внутреннюю Docker-сеть <code style="background: #2d3748; color: white; padding: 2px 8px; border-radius: 4px;">app_network</code>
+    </p>
+</div>
+
+<div style="background: #fff5f5; padding: 30px; border-radius: 10px; margin-top: 20px;">
+    <h2 style="color: #2d3748; margin-bottom: 15px;">👨‍💻 Разработчик</h2>
+    <p style="font-size: 18px;">
+        <strong>Ваше Имя</strong><br>
+        Версия: 1.0.0<br>
+        Год: 2025
+    </p>
+</div>
+{% endblock %}
